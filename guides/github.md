@@ -14,3 +14,7 @@
 - A review-ready branch is not authorization to merge or release. Follow the repository’s gates and the owner’s approval decisions. Don’t weaken a check to get a green badge.
 
 **Not decided here:** mandatory hooks or one global pre-commit tool. Record those only for repos that have chosen them.
+
+## Companion skills
+
+[GitHub Skills](https://github.com/Jeff-Kazzee/github-skills) is the companion repo for skills an agent can load. This guide explains Jeff’s preferences and review expectations; the skill repo supplies task-specific workflows. Follow the target repo’s instructions if they differ.
