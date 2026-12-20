@@ -15,6 +15,15 @@
 
 **Not decided here:** mandatory hooks or one global pre-commit tool. Record those only for repos that have chosen them.
 
+## After a merge
+
+- **Verify what landed.** Record the merged PR, its reviewed head, destination, and resulting commit. For squash or rebase merges, use the forge’s merged record rather than assuming the original commits are ancestors of the destination.
+- **Check before cleaning up.** Check the exact remote ref first; GitHub may already have removed it. If it still exists, check for new commits, open or stacked PRs, another owner, and local worktrees or uncommitted changes. Keep the branch if anything is unclear. A merged release branch and an earlier worktree with unrelated drafts are separate things.
+- **Clean up only the disposable branch.** Get authorization for the exact branch. Use a conditional remote deletion that fails if the tip moves; if that isn’t available, leave it. Never force-delete a branch or remove a local worktree as part of routine closeout.
+- **Close verification separately.** Record any pending rollout and who owns the production check. A merged PR is not proof that the site is live.
+
+Use the [GitHub Flow skill](https://github.com/Jeff-Kazzee/github-skills/tree/main/github-flow) for the step-by-step cleanup checks.
+
 ## Companion skills
 
 [GitHub Skills](https://github.com/Jeff-Kazzee/github-skills) is the companion repo for skills an agent can load. This guide explains Jeff’s preferences and review expectations; the skill repo supplies task-specific workflows. Follow the target repo’s instructions if they differ.
