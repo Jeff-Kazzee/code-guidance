@@ -22,6 +22,12 @@
 
 **Not decided here:** mandatory hooks or one global pre-commit tool. Record those only for repos that have chosen them.
 
+## Verify independently before calling it done
+
+- For behavior changes, use a fresh verifier who did not implement the change. A teammate or a separate agent session can verify it. Use the repo’s existing verification skill and review gates rather than adding a second workflow.
+- Give the verifier the intended outcome, acceptance checks, and exact commit to review. Have them exercise the real user flow when possible, not just reread the implementer’s report.
+- Record what the verifier ran and observed, with the commit and a pass, fail, or blocked verdict. Separate simulated, browser, hardware, and production evidence. Say what remains unverified, and recheck affected behavior if the commit changes.
+
 ## After a merge
 
 - **Verify what landed.** Record the merged PR, its reviewed head, destination, and resulting commit. For squash or rebase merges, use the forge’s merged record rather than assuming the original commits are ancestors of the destination.
