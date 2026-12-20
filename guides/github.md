@@ -2,6 +2,13 @@
 
 **Default:** one clear change on the intended branch. Before editing, inspect the current status and avoid overwriting unrelated work or a moving branch. Don’t impose a branching model on every repo.
 
+## Plan the branch before creating it
+
+- Start by checking for an existing branch or worktree for the same task. Reuse it if it is the right one, and coordinate with its owner instead of creating a duplicate.
+- Put the owner, task or PR link, base branch, purpose, and exit condition in the task record. Give the branch an expected close date or a next review date. Most task branches live only until the work merges, is abandoned, or is superseded.
+- At closeout, report the branch as removed, already absent, or retained with a reason and a next review date. If work is abandoned, preserve any unique commits or uncommitted changes and get approval before cleanup. Age is a cue to review, not permission to delete.
+- Long-lived development, release, and protected branches are explicit exceptions. Document why they exist and who owns them. Do not clean them up as task branches.
+
 ## Before a commit
 
 - Read the repo’s instructions and documented commands. Run the existing formatter, lint or focused tests appropriate to the change. If the repo has hooks, use them; don’t silently bypass them or install new ones by default.
