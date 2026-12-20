@@ -5,3 +5,11 @@
 3. Open only the guide and project note relevant to the task. Broad refactors, dependency upgrades, new frameworks, or tighter CI rules are not bundled with unrelated fixes.
 4. Verify through the path people use. Record what you actually ran, on which revision, and what remains untested. Local tests, hosted CI, preview and production are distinct.
 5. Never copy secrets, private client records, or credentials into this reference. Link to an appropriate source instead of carrying sensitive material over.
+
+## License default for new public code
+
+**Default:** For new code in Jeff’s personal repositories that he intends to publish and can license outright, use [MIT + No Claude (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/LICENSE). It is source-available, not open source under the OSI definition. This does not apply to private or otherwise unpublished work, and it never authorizes making a private repository public.
+
+- For a new public repo, use the upstream license text, identify the actual copyright holder, and make the README and package metadata describe the same license. Do not label it plain MIT or OSI-approved.
+- For an existing repo, check its license, contribution terms, ownership, and third-party notices before proposing a change. Do not add per-file restrictions to otherwise incompatible projects or bundle a license change into routine work. Leave the current terms in place until Jeff approves a repo-specific licensing change.
+- Do not change upstream, client, collaborator, or vendored code without the relevant rights. A new license does not revoke permissions already granted for earlier versions.
